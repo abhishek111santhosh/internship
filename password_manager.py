@@ -88,4 +88,3 @@ if __name__ == "__main__":
         else:
             print("Invalid mode. Please try again.")
         print("-" * 40)  # Separator line for cleaner terminal UI
-        print
